@@ -1,0 +1,4 @@
+geoid_source,records,percent_of_study_records
+Spatial join from coordinates,46894,94.4187170297588
+Unmatched,2771,5.579269520396247
+Non-ambiguous validated tract-code fallback,1,0.002013449844964362

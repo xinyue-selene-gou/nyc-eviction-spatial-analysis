@@ -1,0 +1,19 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+
+# Raw record-level eviction exports are downloaded separately.
+data/Evictions_*.xlsx
+data/Evictions_*.csv
+
+# API credentials and local environment files.
+.Renviron
+.env
+
+# Recreated by code/analysis.R.
+outputs/generated/
+
+# Office lock files and iCloud placeholders.
+~$*
+*.icloud

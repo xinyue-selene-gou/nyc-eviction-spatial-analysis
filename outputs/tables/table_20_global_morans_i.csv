@@ -1,0 +1,2 @@
+sample,tracts,morans_i,expected_i,variance,z_value,analytic_p_value,permutation_p_value_999
+All tracts with valid renter-household denominator,2228,0.0380144100221252,-4.496402877697842e-4,1.9075939924360426e-5,8.806676449850091,6.445555208029917e-19,0.001

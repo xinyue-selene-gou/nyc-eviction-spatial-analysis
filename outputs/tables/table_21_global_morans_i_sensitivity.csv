@@ -1,0 +1,2 @@
+sample,tracts,morans_i,expected_i,z_value,p_value
+Sensitivity: tracts with at least 100 renter households,2134,0.4366180609155511,-4.692632566870014e-4,33.71687637546221,1.6355794641608575e-249

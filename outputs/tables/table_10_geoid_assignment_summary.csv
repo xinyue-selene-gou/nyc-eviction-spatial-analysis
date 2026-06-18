@@ -1,0 +1,2 @@
+total_residential_records,coordinate_records,spatially_assigned_records,fallback_assigned_records,final_assigned_records,final_unmatched_records,final_match_rate,records_with_both_assignments,assignments_in_agreement,assignments_in_conflict
+49666,46895,46894,1,46895,2771,0.9442073047960375,42077,40595,1482

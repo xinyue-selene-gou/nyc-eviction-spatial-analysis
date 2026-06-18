@@ -1,0 +1,9 @@
+item,value
+Outcome,Tract-year executed residential eviction/legal possession records
+Unit of analysis,"Census tract-year, 2021-2025"
+Exposure offset,Log renter households
+Primary model,Negative binomial regression
+Controls,Borough and year fixed effects
+ACS measurement period,ACS 2019-2023 5-year estimates
+ACS predictor specification,Saved ACS table; rent-burden measure unavailable in this run
+Poisson dispersion ratio,2.97
